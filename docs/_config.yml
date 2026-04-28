@@ -18,7 +18,7 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Lab 8 - Shor's Algorithm
+title: Lab 8 - Shor Algorithm
 email: eecs479staff@umich.edu
 description: >- # this means to ignore newlines until "baseurl:"
   Lab 8 of EECS 479: Quantum Computing.
